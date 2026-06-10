@@ -1,0 +1,11 @@
+# ── Task 1: Amazon Scraper ────────────────
+requests==2.31.0
+beautifulsoup4==4.12.3
+
+# ── Task 2: Drone Detection API ───────────
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+ultralytics>=8.3.0
+opencv-python-headless>=4.10.0.84
+numpy>=2.1.0
